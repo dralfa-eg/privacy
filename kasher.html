@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سياسة خصوصية Kasher POS - Kasher POS privacy policy</title>
+<style>
+body{font-family:system-ui,"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.8;max-width:840px;margin:0 auto;padding:28px 20px;color:#1a1a1a;background:#fff}
+h1{font-size:1.6rem;margin:0 0 .4em}h2{font-size:1.15rem;margin:1.7em 0 .35em}
+ul{padding-inline-start:1.2em}li{margin:.3em 0}
+section.en{direction:ltr;text-align:left;border-top:1px solid #ddd;margin-top:2.6em;padding-top:1.6em}
+.meta{color:#444;font-size:.95rem}
+.note{background:#f6f6f6;border-inline-start:4px solid #999;padding:10px 12px;margin:1em 0}
+</style>
+</head>
+<body>
+<section class="ar" dir="rtl" lang="ar">
+<h1>سياسة خصوصية Kasher POS (ألفا كاش)</h1>
+<ul class="meta">
+<li>الناشر: Dr Alfa</li>
+<li>التطبيق: Kasher POS — حزمة <code>com.dralfa.kasher</code></li>
+<li>التواصل بخصوص الخصوصية وحذف البيانات: alfamall2025@gmail.com</li>
+<li>تاريخ السريان: ١ يناير ٢٠٢٧</li>
+</ul>
+
+<p>Kasher POS برنامج كاشير ونقاط بيع للمحلات. البرنامج بيشتغل على الجهاز، والبيع والطباعة شغالين بدون إنترنت. الصفحة دي بتوضح إيه البيانات اللي بتتخزن، وإيه اللي بيطلع من الجهاز، وإمتى.</p>
+
+<h2>١) بيانات بتتخزن على جهازك فقط</h2>
+<ul>
+<li>بيانات المحل: الأصناف والأسعار والمخزون، الفواتير والمبيعات، المرتجعات، العملاء والموردين والأرصدة، المصروفات، الورديات والتقفيلات.</li>
+<li>حسابات الموظفين داخل البرنامج: الاسم، الدور (صاحب محل / مدير / كاشير / مندوب)، والرقم السري مخزّن <strong>مشفّرًا (hash)</strong> مش كنص.</li>
+<li>إعدادات البرنامج وبيانات الترخيص.</li>
+</ul>
+<p>البيانات دي مابتطلعش من الجهاز إلا في الحالة رقم ٢ اللي تحت.</p>
+
+<h2>٢) المزامنة بين أجهزة المحل (اختيارية)</h2>
+<p>لو صاحب المحل فعّل المزامنة وربط أكتر من جهاز، بيانات المحل بتترفع لسيرفر المزامنة (مستضاف على Supabase) عشان الأجهزة تشوف نفس الأصناف والفواتير والأرصدة. اللي بيترفع: الأصناف، العملاء والموردين، الفواتير والمدفوعات، المصروفات، وإعدادات المحل، وحسابات الموظفين (الاسم والدور وبصمة الرقم السري، مش الرقم نفسه).</p>
+<p>البيانات دي بتتخزن في مساحة خاصة بكل محل، ومحدش بيشوفها غير أجهزة المحل المصرّح لها. اللي بيدير المحل يقدر يوقف المزامنة من إعدادات البرنامج في أي وقت.</p>
+
+<h2>٣) قراءة صور فواتير المشتريات (اختيارية)</h2>
+<p>لو صاحب المحل استخدم خاصية قراءة فاتورة المورد بالكاميرا، الصورة بتتبعت لخدمة القراءة عندنا وبعدها لمزوّد قراءة نصوص (Google Gemini) عشان تتحوّل لسطور أصناف. الصورة بتُستخدم للقراءة بس، ومابتُخزّنش عندنا، ومابتُستخدمش لتدريب أي موديل. اللي بيتخزن عندنا عدّاد للاستخدام (كام صورة في اليوم) من غير أي محتوى.</p>
+
+<h2>٤) الاشتراك والدفع</h2>
+<p>لو الاشتراك اتشرى من Google Play، الدفع وبيانات وسيلة الدفع بتتعامل مع جوجل مباشرة — إحنا مانشوفش ولا بنخزن أرقام الكروت. بنستلم من جوجل حالة الاشتراك بس (فعّال / منتهي).</p>
+
+<h2>٥) اللي إحنا مانعملوش</h2>
+<ul>
+<li>مفيش إعلانات، ومفيش أدوات تحليلات أو تتبّع، ومفيش بيع أو تأجير بيانات لأي طرف.</li>
+<li>مفيش جمع لجهات الاتصال أو الرسايل أو الموقع الجغرافي أو الصور إلا الصورة اللي صاحب المحل نفسه بيصوّرها لفاتورة (حالة ٣).</li>
+<li>مفيش جمع بيانات عن الأطفال؛ البرنامج أداة شغل للمحلات.</li>
+</ul>
+
+<h2>٦) مدة الاحتفاظ وحذف البيانات</h2>
+<p>بيانات الجهاز بتفضل لحد ما تمسحها من داخل البرنامج أو تحذف التطبيق أو تمسح بياناته. بيانات المزامنة بتفضل على السيرفر لحد ما صاحب المحل يطلب حذفها. لطلب حذف بيانات المحل من السيرفر، ابعت من إيميل المحل على <strong>alfamall2025@gmail.com</strong> واكتب فيه كود المحل، وهنحذف البيانات في مدة أقصاها ٣٠ يوم.</p>
+
+<h2>٧) الأمان</h2>
+<p>الاتصال بالسيرفر بيكون مشفّر (HTTPS)، وكل محل ليه مساحة منفصلة ووسيلة دخول خاصة بأجهزته. الرقم السري للموظفين بيتخزن مشفّرًا ومش بيطلع من الجهاز كنص.</p>
+
+<h2>٨) تغييرات على السياسة</h2>
+<p>لو طريقة عمل البرنامج اتغيرت، الصفحة دي بتتحدّث وبيتغيّر تاريخ السريان، وبنحدّث إجابات «أمان البيانات» في Google Play لو لزم.</p>
+</section>
+
+<section class="en" dir="ltr" lang="en">
+<h1>Kasher POS privacy policy</h1>
+<ul class="meta">
+<li>Publisher: Dr Alfa</li>
+<li>App: Kasher POS — package <code>com.dralfa.kasher</code></li>
+<li>Privacy and data-deletion contact: alfamall2025@gmail.com</li>
+<li>Effective date: 1 January 2027</li>
+</ul>
+
+<p>Kasher POS is a point-of-sale app for shops. It runs on the device, and selling and printing work without an internet connection. This page explains what is stored, what leaves the device, and when.</p>
+
+<h2>1) Data stored only on your device</h2>
+<ul>
+<li>Shop data: items and prices, stock, sales and invoices, returns, customers and suppliers with balances, expenses, shifts and daily closes.</li>
+<li>Staff accounts inside the app: name, role (owner / manager / cashier / sales rep) and a PIN stored as a <strong>hash</strong>, never as plain text.</li>
+<li>App settings and licence data.</li>
+</ul>
+<p>This data does not leave the device except in case 2 below.</p>
+
+<h2>2) Syncing between shop devices (optional)</h2>
+<p>If the shop owner turns on sync and pairs more than one device, shop data is uploaded to our sync server (hosted on Supabase) so the devices share the same items, invoices and balances. Uploaded: items, customers and suppliers, invoices and payments, expenses, shop settings, and staff accounts (name, role and the PIN hash, not the PIN itself).</p>
+<p>Each shop's data is kept in its own space and is only reachable by that shop's authorised devices. The shop owner can turn sync off in the app at any time.</p>
+
+<h2>3) Reading supplier invoice photos (optional)</h2>
+<p>If the owner uses the camera to read a supplier invoice, the photo is sent to our reading service and then to a text-recognition provider (Google Gemini) to turn it into item lines. The photo is used only for that read, is not stored by us, and is not used to train any model. We keep a usage counter (photos per day) with no content.</p>
+
+<h2>4) Subscription and payment</h2>
+<p>If the subscription is bought through Google Play, payment and payment-method data are handled by Google. We never see or store card numbers; we only receive the subscription state (active / expired).</p>
+
+<h2>5) What we do not do</h2>
+<ul>
+<li>No ads, no analytics or tracking, and no selling or renting of data to anyone.</li>
+<li>No access to contacts, messages, location or photos, other than the invoice photo the owner takes deliberately (case 3).</li>
+<li>No data collection from children; the app is a business tool for shops.</li>
+</ul>
+
+<h2>6) Retention and deletion</h2>
+<p>Device data stays until it is deleted inside the app, or the app is uninstalled or its data cleared. Synced data stays on the server until the owner asks for deletion. To delete a shop's server data, email <strong>alfamall2025@gmail.com</strong> from the shop's email address with the shop code, and we delete it within 30 days.</p>
+
+<h2>7) Security</h2>
+<p>Server connections use HTTPS. Each shop has a separate data space and its own device authorisation. Staff PINs are stored hashed and never leave the device as plain text.</p>
+
+<h2>8) Changes</h2>
+<p>If how the app works changes, this page is updated with a new effective date, and the Google Play Data safety answers are updated where needed.</p>
+</section>
+</body>
+</html>
